@@ -1,1 +1,0 @@
-In the era of software testing, the input generator is an important part of software testing
